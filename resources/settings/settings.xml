@@ -1,31 +1,143 @@
 <settings>
-    <!-- Цей файл визначає структуру меню налаштувань. -->
-    <!-- Усі назви та опції посилаються на файл strings.xml. -->
+    <setting propertyKey="Theme" title="@Strings.ThemeTitle">
+        <settingConfig type="list">
+            <listEntry value="0">@Strings.ThemeUATactical</listEntry>
+            <listEntry value="1">@Strings.ThemeClassicMono</listEntry>
+            <listEntry value="2">@Strings.ThemeMilitaryOlive</listEntry>
+            <listEntry value="3">@Strings.ThemeCrimsonNight</listEntry>
+            <listEntry value="4">@Strings.ThemeArcticCyan</listEntry>
+            <listEntry value="5">@Strings.ThemeLightMIP</listEntry>
+        </settingConfig>
+    </setting>
 
-    <!-- Налаштування Батареї -->
+    <setting propertyKey="ClockStyle" title="@Strings.ClockStyleTitle">
+        <settingConfig type="list">
+            <listEntry value="0">@Strings.ClockStyleSystem</listEntry>
+            <listEntry value="1">@Strings.ClockStyleCasio</listEntry>
+        </settingConfig>
+    </setting>
+
     <setting propertyKey="BatteryDisplayType" title="@Strings.BatteryDisplayTitle">
         <settingConfig type="list">
             <listEntry value="0">@Strings.SettingOff</listEntry>
             <listEntry value="1">@Strings.SettingIcons</listEntry>
             <listEntry value="2">@Strings.SettingPercent</listEntry>
             <listEntry value="3">@Strings.SettingDays</listEntry>
+            <listEntry value="4">@Strings.SettingIconPercent</listEntry>
         </settingConfig>
     </setting>
 
-    <!-- Налаштування Прогрес Бару -->
     <setting propertyKey="BarType" title="@Strings.BarTypeTitle">
         <settingConfig type="list">
             <listEntry value="0">@Strings.SettingOff</listEntry>
             <listEntry value="1">@Strings.BarTypeSteps</listEntry>
             <listEntry value="2">@Strings.BarTypeBattery</listEntry>
             <listEntry value="3">@Strings.BarTypeCalories</listEntry>
-            <listEntry value="4">@Strings.BarTypeActiveWeek</listEntry> 
+            <listEntry value="4">@Strings.BarTypeActiveWeek</listEntry>
             <listEntry value="5">@Strings.BarTypeBodyBattery</listEntry>
         </settingConfig>
     </setting>
 
-    <!-- Перемикачі (Boolean) -->
-    <setting propertyKey="ShowSun" title="@Strings.ShowSunTitle">
+    <setting propertyKey="BarStyle" title="@Strings.BarStyleTitle">
+        <settingConfig type="list">
+            <listEntry value="0">@Strings.BarStyleHorizontal</listEntry>
+            <listEntry value="1">@Strings.BarStyleArc</listEntry>
+        </settingConfig>
+    </setting>
+
+    <setting propertyKey="LeftField" title="@Strings.LeftFieldTitle">
+        <settingConfig type="list">
+            <listEntry value="0">@Strings.SettingOff</listEntry>
+            <listEntry value="1">@Strings.FieldSteps</listEntry>
+            <listEntry value="2">@Strings.FieldHeartRate</listEntry>
+            <listEntry value="3">@Strings.FieldPressure</listEntry>
+            <listEntry value="4">@Strings.FieldCalories</listEntry>
+            <listEntry value="5">@Strings.FieldBodyBattery</listEntry>
+            <listEntry value="6">@Strings.FieldDistance</listEntry>
+            <listEntry value="7">@Strings.FieldAltitude</listEntry>
+            <listEntry value="8">@Strings.FieldStress</listEntry>
+            <listEntry value="9">@Strings.FieldFloors</listEntry>
+            <listEntry value="10">@Strings.FieldUTC</listEntry>
+            <listEntry value="11">@Strings.FieldWind</listEntry>
+            <listEntry value="12">@Strings.FieldHumidity</listEntry>
+        </settingConfig>
+    </setting>
+
+    <setting propertyKey="CenterField" title="@Strings.CenterFieldTitle">
+        <settingConfig type="list">
+            <listEntry value="0">@Strings.SettingOff</listEntry>
+            <listEntry value="1">@Strings.FieldSteps</listEntry>
+            <listEntry value="2">@Strings.FieldHeartRate</listEntry>
+            <listEntry value="3">@Strings.FieldPressure</listEntry>
+            <listEntry value="4">@Strings.FieldCalories</listEntry>
+            <listEntry value="5">@Strings.FieldBodyBattery</listEntry>
+            <listEntry value="6">@Strings.FieldDistance</listEntry>
+            <listEntry value="7">@Strings.FieldAltitude</listEntry>
+            <listEntry value="8">@Strings.FieldStress</listEntry>
+            <listEntry value="9">@Strings.FieldFloors</listEntry>
+            <listEntry value="10">@Strings.FieldUTC</listEntry>
+            <listEntry value="11">@Strings.FieldWind</listEntry>
+            <listEntry value="12">@Strings.FieldHumidity</listEntry>
+        </settingConfig>
+    </setting>
+
+    <setting propertyKey="RightField" title="@Strings.RightFieldTitle">
+        <settingConfig type="list">
+            <listEntry value="0">@Strings.SettingOff</listEntry>
+            <listEntry value="1">@Strings.FieldSteps</listEntry>
+            <listEntry value="2">@Strings.FieldHeartRate</listEntry>
+            <listEntry value="3">@Strings.FieldPressure</listEntry>
+            <listEntry value="4">@Strings.FieldCalories</listEntry>
+            <listEntry value="5">@Strings.FieldBodyBattery</listEntry>
+            <listEntry value="6">@Strings.FieldDistance</listEntry>
+            <listEntry value="7">@Strings.FieldAltitude</listEntry>
+            <listEntry value="8">@Strings.FieldStress</listEntry>
+            <listEntry value="9">@Strings.FieldFloors</listEntry>
+            <listEntry value="10">@Strings.FieldUTC</listEntry>
+            <listEntry value="11">@Strings.FieldWind</listEntry>
+            <listEntry value="12">@Strings.FieldHumidity</listEntry>
+        </settingConfig>
+    </setting>
+
+    <setting propertyKey="PressureUnit" title="@Strings.PressureUnitTitle">
+        <settingConfig type="list">
+            <listEntry value="0">@Strings.UnitMmHg</listEntry>
+            <listEntry value="1">@Strings.UnitHPa</listEntry>
+        </settingConfig>
+    </setting>
+
+    <setting propertyKey="PressureType" title="@Strings.PressureTypeTitle">
+        <settingConfig type="list">
+            <listEntry value="0">@Strings.PressureAmbient</listEntry>
+            <listEntry value="1">@Strings.PressureSeaLevel</listEntry>
+        </settingConfig>
+    </setting>
+
+    <setting propertyKey="SunMode" title="@Strings.SunModeTitle">
+        <settingConfig type="list">
+            <listEntry value="0">@Strings.SettingOff</listEntry>
+            <listEntry value="1">@Strings.SunModeBoth</listEntry>
+            <listEntry value="2">@Strings.SunModeCountdown</listEntry>
+        </settingConfig>
+    </setting>
+
+    <setting propertyKey="DateFormat" title="@Strings.DateFormatTitle">
+        <settingConfig type="list">
+            <listEntry value="0">@Strings.DateFormatModern</listEntry>
+            <listEntry value="1">@Strings.DateFormatClassic</listEntry>
+            <listEntry value="2">@Strings.DateFormatNumeric</listEntry>
+        </settingConfig>
+    </setting>
+
+    <setting propertyKey="DateLang" title="@Strings.DateLangTitle">
+        <settingConfig type="list">
+            <listEntry value="0">@Strings.DateLangAuto</listEntry>
+            <listEntry value="1">@Strings.DateLangUkr</listEntry>
+            <listEntry value="2">@Strings.DateLangEng</listEntry>
+        </settingConfig>
+    </setting>
+
+    <setting propertyKey="ShowWeather" title="@Strings.ShowWeatherTitle">
         <settingConfig type="boolean" />
     </setting>
 
@@ -33,19 +145,19 @@
         <settingConfig type="boolean" />
     </setting>
 
-    <setting propertyKey="ShowPressure" title="@Strings.ShowPressureTitle">
-        <settingConfig type="boolean" />
-    </setting>
-
-    <setting propertyKey="ShowSteps" title="@Strings.ShowStepsTitle">
-        <settingConfig type="boolean" />
-    </setting>
-    
-    <setting propertyKey="ShowCity" title="@Strings.ShowCityTitle">
-        <settingConfig type="boolean" />
-    </setting>
-
     <setting propertyKey="ShowSeconds" title="@Strings.ShowSecondsTitle">
+        <settingConfig type="boolean" />
+    </setting>
+
+    <setting propertyKey="AlwaysOnSeconds" title="@Strings.AlwaysOnSecondsTitle">
+        <settingConfig type="boolean" />
+    </setting>
+
+    <setting propertyKey="ShowStatus" title="@Strings.ShowStatusTitle">
+        <settingConfig type="boolean" />
+    </setting>
+
+    <setting propertyKey="LeadingZero" title="@Strings.LeadingZeroTitle">
         <settingConfig type="boolean" />
     </setting>
 </settings>

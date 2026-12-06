@@ -1,18 +1,45 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <resources>
-    <!-- Видимість блоків (Boolean: true/false) -->
-    <property id="ShowSun" type="boolean">true</property>
-    <property id="ShowDate" type="boolean">true</property>
-    <property id="ShowPressure" type="boolean">true</property>
-    <property id="ShowSteps" type="boolean">true</property>
-    <property id="ShowCity" type="boolean">true</property>
-    <property id="ShowSeconds" type="boolean">true</property>
+    <!-- Кольорова тема: 0=UA Tactical, 1=Classic Mono, 2=Military Olive, 3=Crimson Night, 4=Arctic Cyan, 5=Light MIP -->
+    <property id="Theme" type="number">0</property>
 
-    <!-- Тип Прогрес Бару -->
-    <!-- 0=Вимк, 1=Кроки, 2=Батарея, 3=Калорії, 4=Хв. активності, 5=Body Battery -->
+    <!-- Стиль цифр часу: 0=Системний, 1=Casio Tactical (7-сегментний вектор) -->
+    <property id="ClockStyle" type="number">0</property>
+
+    <!-- Батарея: 0=Вимк, 1=Іконка, 2=Відсотки, 3=Дні, 4=Іконка + % -->
+    <property id="BatteryDisplayType" type="number">4</property>
+
+    <!-- Прогрес-бар: 0=Вимк, 1=Кроки, 2=Батарея, 3=Калорії, 4=Хв. активності, 5=Body Battery -->
     <property id="BarType" type="number">1</property>
 
-    <!-- Тип відображення батареї -->
-    <!-- 0=Вимкнено, 1=Іконки, 2=Відсотки, 3=Дні -->
-    <property id="BatteryDisplayType" type="number">1</property>
+    <!-- Стиль прогрес-бару: 0=Горизонтальний (12 сегментів), 1=Дуга по обідку -->
+    <property id="BarStyle" type="number">0</property>
+
+    <!-- Поля даних (0..12): 0=Вимк, 1=Кроки, 2=Пульс, 3=Тиск, 4=Калорії, 5=Body Battery, 6=Дистанція, 7=Висота, 8=Стрес, 9=Поверхи, 10=UTC, 11=Вітер, 12=Вологість -->
+    <property id="LeftField" type="number">1</property>
+    <property id="CenterField" type="number">2</property>
+    <property id="RightField" type="number">3</property>
+
+    <!-- Одиниці тиску: 0=мм рт.ст., 1=гПа -->
+    <property id="PressureUnit" type="number">0</property>
+
+    <!-- Тип тиску: 0=Атмосферний (станційний), 1=Рівень моря (MSLP) -->
+    <property id="PressureType" type="number">0</property>
+
+    <!-- Режим сонця: 0=Вимк, 1=Схід і Захід, 2=Відлік до наступної події -->
+    <property id="SunMode" type="number">1</property>
+
+    <!-- Формат дати: 0=НД · 06 ГРУ, 1=06-НЕД-12, 2=06.12.2026 -->
+    <property id="DateFormat" type="number">0</property>
+
+    <!-- Мова дати: 0=Авто, 1=Українська, 2=English -->
+    <property id="DateLang" type="number">0</property>
+
+    <!-- Перемикачі -->
+    <property id="ShowWeather" type="boolean">true</property>
+    <property id="ShowDate" type="boolean">true</property>
+    <property id="ShowSeconds" type="boolean">true</property>
+    <property id="AlwaysOnSeconds" type="boolean">true</property>
+    <property id="ShowStatus" type="boolean">true</property>
+    <property id="LeadingZero" type="boolean">true</property>
 </resources>

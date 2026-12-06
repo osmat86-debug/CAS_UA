@@ -1,0 +1,85 @@
+<strings>
+    <!-- General -->
+    <string id="AppName">CAS UA 2.0</string>
+    <string id="SettingOff">Off</string>
+
+    <!-- Settings Titles -->
+    <string id="ThemeTitle">Color Theme</string>
+    <string id="ClockStyleTitle">Clock Digit Style</string>
+    <string id="BatteryDisplayTitle">Battery Display</string>
+    <string id="BarTypeTitle">Progress Bar Metric</string>
+    <string id="BarStyleTitle">Progress Bar Style</string>
+    <string id="LeftFieldTitle">Left Data Field</string>
+    <string id="CenterFieldTitle">Center Data Field</string>
+    <string id="RightFieldTitle">Right Data Field</string>
+    <string id="PressureUnitTitle">Pressure Units</string>
+    <string id="PressureTypeTitle">Pressure Source</string>
+    <string id="SunModeTitle">Sunrise / Sunset</string>
+    <string id="DateFormatTitle">Date Format</string>
+    <string id="DateLangTitle">Date Language</string>
+    <string id="ShowWeatherTitle">Weather &amp; Location</string>
+    <string id="ShowDateTitle">Show Date</string>
+    <string id="ShowSecondsTitle">Show Seconds</string>
+    <string id="AlwaysOnSecondsTitle">Always-On Seconds (1Hz MIP)</string>
+    <string id="ShowStatusTitle">Status (BT / Notifications / DND)</string>
+    <string id="LeadingZeroTitle">Leading Zero Hours (09:00)</string>
+
+    <!-- Themes -->
+    <string id="ThemeUATactical">UA Tactical (Gold / Azure)</string>
+    <string id="ThemeClassicMono">Classic Mono (B&amp;W)</string>
+    <string id="ThemeMilitaryOlive">Military Olive</string>
+    <string id="ThemeCrimsonNight">Crimson Night</string>
+    <string id="ThemeArcticCyan">Arctic Cyan</string>
+    <string id="ThemeLightMIP">Light MIP (Daylight)</string>
+
+    <!-- Clock Style -->
+    <string id="ClockStyleSystem">System Bold</string>
+    <string id="ClockStyleCasio">Casio Tactical (7-Segment)</string>
+
+    <!-- Battery -->
+    <string id="SettingIcons">Icon</string>
+    <string id="SettingPercent">Percent (%)</string>
+    <string id="SettingDays">Days Remaining</string>
+    <string id="SettingIconPercent">Icon + Percent</string>
+
+    <!-- Progress Bar -->
+    <string id="BarTypeSteps">Steps Goal</string>
+    <string id="BarTypeBattery">Battery Level</string>
+    <string id="BarTypeCalories">Calories</string>
+    <string id="BarTypeActiveWeek">Active Minutes (Week)</string>
+    <string id="BarTypeBodyBattery">Body Battery</string>
+    <string id="BarStyleHorizontal">Horizontal (12 Segments)</string>
+    <string id="BarStyleArc">Perimeter Arc Gauge</string>
+
+    <!-- Data Fields -->
+    <string id="FieldSteps">Steps</string>
+    <string id="FieldHeartRate">Heart Rate</string>
+    <string id="FieldPressure">Pressure &amp; Trend</string>
+    <string id="FieldCalories">Calories</string>
+    <string id="FieldBodyBattery">Body Battery</string>
+    <string id="FieldDistance">Distance</string>
+    <string id="FieldAltitude">Altitude</string>
+    <string id="FieldStress">Stress</string>
+    <string id="FieldFloors">Floors Climbed</string>
+    <string id="FieldUTC">UTC Time</string>
+    <string id="FieldWind">Wind Speed</string>
+    <string id="FieldHumidity">Humidity</string>
+
+    <!-- Pressure -->
+    <string id="UnitMmHg">mmHg</string>
+    <string id="UnitHPa">hPa</string>
+    <string id="PressureAmbient">Ambient (Station)</string>
+    <string id="PressureSeaLevel">Sea Level (MSLP)</string>
+
+    <!-- Sun -->
+    <string id="SunModeBoth">Sunrise &amp; Sunset</string>
+    <string id="SunModeCountdown">Next Event Countdown</string>
+
+    <!-- Date -->
+    <string id="DateFormatModern">SU · 06 DEC</string>
+    <string id="DateFormatClassic">06-SUN-12</string>
+    <string id="DateFormatNumeric">06.12.2026</string>
+    <string id="DateLangAuto">Auto (Watch Language)</string>
+    <string id="DateLangUkr">Ukrainian</string>
+    <string id="DateLangEng">English</string>
+</strings>

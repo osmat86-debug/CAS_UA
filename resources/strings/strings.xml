@@ -1,28 +1,85 @@
-<!-- Цей файл має містити ТІЛЬКИ теги <strings> та <string> -->
 <strings>
     <!-- Загальні -->
-    <string id="AppName">Casua Watchface</string>
+    <string id="AppName">CAS UA 2.0</string>
     <string id="SettingOff">Вимкнено</string>
 
-    <!-- Назви Налаштувань (Заголовки) -->
-    <string id="BatteryDisplayTitle">Відображення Батареї</string>
-    <string id="BarTypeTitle">Прогрес Бар</string>
-    <string id="ShowSunTitle">Показувати Схід/Захід сонця</string>
-    <string id="ShowDateTitle">Показувати Дату</string>
-    <string id="ShowPressureTitle">Показувати Тиск та Тренд</string>
-    <string id="ShowStepsTitle">Показувати Кроки (текст)</string>
-    <string id="ShowCityTitle">Показувати Назву міста</string>
-    <string id="ShowSecondsTitle">Показувати Секунди</string>
+    <!-- Заголовки налаштувань -->
+    <string id="ThemeTitle">Кольорова тема</string>
+    <string id="ClockStyleTitle">Шрифт годинника</string>
+    <string id="BatteryDisplayTitle">Відображення батареї</string>
+    <string id="BarTypeTitle">Прогрес-бар (метрика)</string>
+    <string id="BarStyleTitle">Стиль прогрес-бару</string>
+    <string id="LeftFieldTitle">Ліве поле даних</string>
+    <string id="CenterFieldTitle">Центральне поле даних</string>
+    <string id="RightFieldTitle">Праве поле даних</string>
+    <string id="PressureUnitTitle">Одиниці тиску</string>
+    <string id="PressureTypeTitle">Джерело тиску</string>
+    <string id="SunModeTitle">Схід / Захід сонця</string>
+    <string id="DateFormatTitle">Формат дати</string>
+    <string id="DateLangTitle">Мова дати</string>
+    <string id="ShowWeatherTitle">Погода та локація</string>
+    <string id="ShowDateTitle">Показувати дату</string>
+    <string id="ShowSecondsTitle">Показувати секунди</string>
+    <string id="AlwaysOnSecondsTitle">Секунди завжди (1Hz MIP)</string>
+    <string id="ShowStatusTitle">Статус (BT / Сповіщення / DND)</string>
+    <string id="LeadingZeroTitle">Ведучий нуль годин (09:00)</string>
 
-    <!-- Опції для "Відображення Батареї" -->
-    <string id="SettingIcons">Іконки</string>
+    <!-- Теми -->
+    <string id="ThemeUATactical">UA Tactical (Золото / Блакить)</string>
+    <string id="ThemeClassicMono">Classic Mono (Чорно-біла)</string>
+    <string id="ThemeMilitaryOlive">Military Olive (Олива)</string>
+    <string id="ThemeCrimsonNight">Crimson Night (Червона)</string>
+    <string id="ThemeArcticCyan">Arctic Cyan (Крижана)</string>
+    <string id="ThemeLightMIP">Light MIP (Світла денна)</string>
+
+    <!-- Шрифт -->
+    <string id="ClockStyleSystem">Системний (жирний)</string>
+    <string id="ClockStyleCasio">Casio Tactical (7-сегментний)</string>
+
+    <!-- Батарея -->
+    <string id="SettingIcons">Іконка</string>
     <string id="SettingPercent">Відсотки (%)</string>
     <string id="SettingDays">Залишок (Дні)</string>
+    <string id="SettingIconPercent">Іконка + Відсотки</string>
 
-    <!-- Опції для "Прогрес Бар" -->
+    <!-- Прогрес-бар -->
     <string id="BarTypeSteps">Кроки (від цілі)</string>
-    <string id="BarTypeBattery">Рівень Батареї</string>
-    <string id="BarTypeCalories">Калорії (від цілі)</string>
+    <string id="BarTypeBattery">Рівень батареї</string>
+    <string id="BarTypeCalories">Калорії</string>
     <string id="BarTypeActiveWeek">Хвилини активності (тиждень)</string>
     <string id="BarTypeBodyBattery">Body Battery</string>
+    <string id="BarStyleHorizontal">Горизонтальний (12 сегментів)</string>
+    <string id="BarStyleArc">Дуга по обідку екрана</string>
+
+    <!-- Поля даних -->
+    <string id="FieldSteps">Кроки</string>
+    <string id="FieldHeartRate">Пульс (ЧСС)</string>
+    <string id="FieldPressure">Тиск та тренд</string>
+    <string id="FieldCalories">Калорії</string>
+    <string id="FieldBodyBattery">Body Battery</string>
+    <string id="FieldDistance">Дистанція</string>
+    <string id="FieldAltitude">Висота (альтиметр)</string>
+    <string id="FieldStress">Стрес</string>
+    <string id="FieldFloors">Поверхи</string>
+    <string id="FieldUTC">Час UTC</string>
+    <string id="FieldWind">Вітер</string>
+    <string id="FieldHumidity">Вологість</string>
+
+    <!-- Тиск -->
+    <string id="UnitMmHg">мм рт. ст. (mmHg)</string>
+    <string id="UnitHPa">гПа (hPa)</string>
+    <string id="PressureAmbient">Атмосферний (локальний)</string>
+    <string id="PressureSeaLevel">Рівень моря (MSLP)</string>
+
+    <!-- Сонце -->
+    <string id="SunModeBoth">Схід та Захід</string>
+    <string id="SunModeCountdown">Відлік до наступної події</string>
+
+    <!-- Дата -->
+    <string id="DateFormatModern">НД · 06 ГРУ</string>
+    <string id="DateFormatClassic">06-НЕД-12</string>
+    <string id="DateFormatNumeric">06.12.2026</string>
+    <string id="DateLangAuto">Авто (мова годинника)</string>
+    <string id="DateLangUkr">Українська</string>
+    <string id="DateLangEng">English</string>
 </strings>
