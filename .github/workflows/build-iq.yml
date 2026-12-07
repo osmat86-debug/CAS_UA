@@ -1,0 +1,48 @@
+name: Build Garmin Connect IQ (.iq)
+
+on:
+  push:
+    branches: [ main ]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build-iq:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Prepare developer signing key
+        env:
+          DEV_KEY_B64: ${{ secrets.GARMIN_DEVELOPER_KEY_B64 }}
+        run: |
+          if [ -n "$DEV_KEY_B64" ]; then
+            echo "Using repository secret GARMIN_DEVELOPER_KEY_B64"
+            echo "$DEV_KEY_B64" | base64 -d > ./developer_key.der
+          else
+            echo "::warning::GARMIN_DEVELOPER_KEY_B64 secret not set — generating temporary RSA-4096 key for build verification."
+            openssl genrsa -out ./developer_key.pem 4096
+            openssl pkcs8 -topk8 -inform PEM -outform DER -in ./developer_key.pem -out ./developer_key.der -nocrypt
+            rm -f ./developer_key.pem
+          fi
+
+      - name: Export Connect IQ package (.iq)
+        uses: blackshadev/garmin-connectiq-release-action@9.3.0
+        with:
+          developerKey: ./developer_key.der
+          projectJungle: ./monkey.jungle
+          outputPath: ./out/CAS_UA.iq
+
+      - name: Clean up signing key
+        if: always()
+        run: rm -f ./developer_key.der
+
+      - name: Upload CAS_UA.iq artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: CAS_UA-iq
+          path: ./out/CAS_UA.iq
+          retention-days: 90
