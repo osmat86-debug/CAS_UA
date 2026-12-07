@@ -529,12 +529,12 @@ class casuaView extends Ui.WatchFace {
     }
 
     function drawDataFields(dc) {
-        var active = [];
-        if (mSettings.leftField > 0) { active.add(mSettings.leftField); }
-        if (mSettings.centerField > 0) { active.add(mSettings.centerField); }
-        if (mSettings.rightField > 0) { active.add(mSettings.rightField); }
+        var active = new [3];
+        var count = 0;
+        if (mSettings.leftField > 0) { active[count] = mSettings.leftField; count++; }
+        if (mSettings.centerField > 0) { active[count] = mSettings.centerField; count++; }
+        if (mSettings.rightField > 0) { active[count] = mSettings.rightField; count++; }
 
-        var count = active.size();
         if (count == 0) { return; }
 
         var y = Math.round(mHeight * 0.745).toNumber();
@@ -692,12 +692,12 @@ class casuaView extends Ui.WatchFace {
         }
         // Data fields zone
         if (y >= mHeight * 0.68 && y <= mHeight * 0.82) {
-            var active = [];
-            if (mSettings.leftField > 0) { active.add(mSettings.leftField); }
-            if (mSettings.centerField > 0) { active.add(mSettings.centerField); }
-            if (mSettings.rightField > 0) { active.add(mSettings.rightField); }
+            var active = new [3];
+            var count = 0;
+            if (mSettings.leftField > 0) { active[count] = mSettings.leftField; count++; }
+            if (mSettings.centerField > 0) { active[count] = mSettings.centerField; count++; }
+            if (mSettings.rightField > 0) { active[count] = mSettings.rightField; count++; }
 
-            var count = active.size();
             var fieldType = 0;
             if (count == 1) {
                 fieldType = active[0];
