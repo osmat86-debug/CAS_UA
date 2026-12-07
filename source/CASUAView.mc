@@ -239,12 +239,8 @@ class casuaView extends Ui.WatchFace {
         if (mSettings.clockStyle == 1) {
             var dW = Math.round(25 * mScale).toNumber();
             var dH = Math.round(46 * mScale).toNumber();
-            var thick = Math.round(4 * mScale).toNumber();
-            if (thick < 3) { thick = 3; }
-            var gap = Math.round(5 * mScale).toNumber();
-            var cW = Math.round(8 * mScale).toNumber();
-            var totalW = TacticalDigits.measureTimeWidth(timeStr, dW, gap, cW);
-            TacticalDigits.drawTime(dc, mCx - totalW / 2 + shiftX, mCy - Math.round(8 * mScale).toNumber() + shiftY, dW, dH, thick, gap, cW, timeStr, mPalette[:aod], null);
+            var totalW = TacticalDigits.measureTimeWidth(timeStr, dW);
+            TacticalDigits.drawTime(dc, mCx - totalW / 2 + shiftX, mCy - Math.round(8 * mScale).toNumber() + shiftY, dW, dH, timeStr, mPalette[:aod], null);
         } else {
             dc.setColor(mPalette[:aod], Gfx.COLOR_TRANSPARENT);
             dc.drawText(mCx + shiftX, mCy - Math.round(8 * mScale).toNumber() + shiftY, mClockFont, timeStr, Gfx.TEXT_JUSTIFY_CENTER | Gfx.TEXT_JUSTIFY_VCENTER);
@@ -463,16 +459,12 @@ class casuaView extends Ui.WatchFace {
             // Casio Tactical Vector 7-segment clock
             var dW = Math.round((showSec ? 25 : 28) * mScale).toNumber();
             var dH = Math.round((showSec ? 48 : 54) * mScale).toNumber();
-            var thick = Math.round(4.5 * mScale).toNumber();
-            if (thick < 3) { thick = 3; }
-            var gap = Math.round(5 * mScale).toNumber();
-            var cW = Math.round(8 * mScale).toNumber();
 
-            timeW = TacticalDigits.measureTimeWidth(timeStr, dW, gap, cW);
+            timeW = TacticalDigits.measureTimeWidth(timeStr, dW);
             var totalW = showSec ? (timeW + secGap + secW) : timeW;
             timeLeft = mCx - totalW / 2;
 
-            TacticalDigits.drawTime(dc, timeLeft, y, dW, dH, thick, gap, cW, timeStr, mPalette[:fg], mPalette[:ghost]);
+            TacticalDigits.drawTime(dc, timeLeft, y, dW, dH, timeStr, mPalette[:fg], mPalette[:ghost]);
         } else {
             // System bold font
             timeW = dc.getTextWidthInPixels(timeStr, mClockFont);

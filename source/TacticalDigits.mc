@@ -4,31 +4,39 @@ using Toybox.Math;
 // Resolution-independent tactical 7-segment vector digit renderer (Casio style)
 module TacticalDigits {
     // Segment bitmask per digit 0-9:
-    // bit 0 = top (A), bit 1 = top-right (B), bit 2 = bottom-right (C),
-    // bit 3 = bottom (D), bit 4 = bottom-left (E), bit 5 = top-left (F), bit 6 = middle (G)
+    // bit 0=A(top), 1=B(tr), 2=C(br), 3=D(bot), 4=E(bl), 5=F(tl), 6=G(mid)
     const DIGIT_MASKS = [
-        0x3F, // 0: A B C D E F
-        0x06, // 1: B C
-        0x5B, // 2: A B D E G
-        0x4F, // 3: A B C D G
-        0x66, // 4: B C F G
-        0x6D, // 5: A C D F G
-        0x7D, // 6: A C D E F G
-        0x07, // 7: A B C
-        0x7F, // 8: A B C D E F G
-        0x6F  // 9: A B C D F G
+        0x3F, // 0
+        0x06, // 1
+        0x5B, // 2
+        0x4F, // 3
+        0x66, // 4
+        0x6D, // 5
+        0x7D, // 6
+        0x07, // 7
+        0x7F, // 8
+        0x6F  // 9
     ];
 
-    function measureTimeWidth(timeStr, digitW, gap, colonW) {
+    function calcMetrics(digitW) {
+        var thick = Math.round(digitW * 0.18).toNumber();
+        if (thick < 3) { thick = 3; }
+        var gap = Math.round(digitW * 0.20).toNumber();
+        if (gap < 2) { gap = 2; }
+        var colonW = Math.round(digitW * 0.32).toNumber();
+        if (colonW < 4) { colonW = 4; }
+        return [thick, gap, colonW];
+    }
+
+    function measureTimeWidth(timeStr, digitW) {
+        var m = calcMetrics(digitW);
+        var gap = m[1];
+        var colonW = m[2];
         var total = 0;
         var len = timeStr.length();
         for (var i = 0; i < len; i++) {
             var ch = timeStr.substring(i, i + 1);
-            if (ch.equals(":")) {
-                total += colonW;
-            } else {
-                total += digitW;
-            }
+            total += ch.equals(":") ? colonW : digitW;
             if (i < len - 1) {
                 total += gap;
             }
@@ -36,8 +44,13 @@ module TacticalDigits {
         return total;
     }
 
-    // Draws "HH:MM" left-aligned at (startX, cy) vertically centered
-    function drawTime(dc, startX, cy, digitW, digitH, thick, gap, colonW, timeStr, fgColor, ghostColor) {
+    // Draws "HH:MM" left-aligned at (startX, cy) vertically centered (8 args <= 9 limit)
+    function drawTime(dc, startX, cy, digitW, digitH, timeStr, fgColor, ghostColor) {
+        var m = calcMetrics(digitW);
+        var thick = m[0];
+        var gap = m[1];
+        var colonW = m[2];
+
         var x = startX;
         var topY = cy - (digitH / 2);
         var len = timeStr.length();
@@ -50,7 +63,7 @@ module TacticalDigits {
             } else {
                 var num = ch.toNumber();
                 if (num != null && num >= 0 && num <= 9) {
-                    drawDigit(dc, x, topY, digitW, digitH, thick, DIGIT_MASKS[num], fgColor, ghostColor);
+                    drawDigit(dc, x, topY, digitW, digitH, DIGIT_MASKS[num], fgColor, ghostColor);
                 }
                 x += digitW + gap;
             }
@@ -66,7 +79,9 @@ module TacticalDigits {
         dc.fillRoundedRectangle(cx - r, cy + dy - r, r * 2, r * 2, 1);
     }
 
-    function drawDigit(dc, x, y, w, h, t, mask, fgColor, ghostColor) {
+    function drawDigit(dc, x, y, w, h, mask, fgColor, ghostColor) {
+        var t = Math.round(w * 0.18).toNumber();
+        if (t < 3) { t = 3; }
         var halfH = h / 2;
         var pad = 1;
         var segH = halfH - t - pad;
